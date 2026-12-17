@@ -1,5 +1,16 @@
 ## [Unreleased]
 
+## [0.1.16] - 2026-12-17
+
+### Security
+
+- `nokogiri` is no longer pinned to exactly 1.18.10 (`= 1.18.10` in the gemspec forced every
+  application using ftr_ruby onto that version). It is now `~> 1.19, >= 1.19.5`, which takes in the
+  fixes for the Nokogiri advisories published in June and November 2026 (GHSA-phwj-rprq-35pp,
+  GHSA-wfpw-mmfh-qq69, GHSA-p67v-3w7g-wjg7, GHSA-wjv4-x9w8-wm3h, GHSA-3w22-6jfg-527w,
+  GHSA-4p39-36wj-23h4 and others). The lockfile now has 1.19.7; nothing else changed. Reported by
+  @knirirr (issue #1). All 39 specs pass.
+
 ## [0.1.15] - 2026-07-08
 
 ### Changed
